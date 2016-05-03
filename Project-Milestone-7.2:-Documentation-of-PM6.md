@@ -9,6 +9,8 @@ The monolithic application was divided into two parts:
 
 ### Architecture:
 
+![](https://www.draw.io/#G0B6awiKQdHKNyOThHcmdWZjBDSUk)
+
 <br />
 <br />
 A separate VM is being used for running our database using AWS RDS so that impact to database will not have any impact on Gateway service API’s.</br><br>
