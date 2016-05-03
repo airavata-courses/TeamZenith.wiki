@@ -4,7 +4,6 @@ The monolithic application was divided into two parts:
 * TeamZenithGatewayUI: This service contains all UI specific components and it is independently deployable. It also supports user management along with Oauth2 token Management. The communication is handled by making  HTTPS POST request to REST services handled by AJAX.
 * GatewayAPI: This service act as an endpoint for functionalities like OAuth token generation, user authentication,  Job related services and Database services.
 <br>We designed it this way so that all the main services(GatewayAPI) can be accessed by any client irrespective of the UI.
-***
 <br />
 A separate VM is being used for running our database using AWS RDS so that impact to database will not have any impact on Gateway service API’s.</br><br>
 We have not used any third party tools for the communication purposes, one of the reasons is that we didn't find a compelling requirement as of now to implement this since we have only two services in our project. In future we would really like to use this in our project.</br><br>
