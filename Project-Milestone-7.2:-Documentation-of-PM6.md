@@ -5,6 +5,7 @@ The monolithic application was divided into two parts:
 * GatewayAPI: This service act as an endpoint for functionalities like OAuth token generation, user authentication,  Job related services and Database services.
 <br>We designed it this way so that all the main services(GatewayAPI) can be accessed by any client irrespective of the UI.
 ***
+<br />
 A separate VM is being used for running our database using AWS RDS so that impact to database will not have any impact on Gateway service API’s.</br><br>
 We have not used any third party tools for the communication purposes, one of the reasons is that we didn't find a compelling requirement as of now to implement this since we have only two services in our project. In future we would really like to use this in our project.</br><br>
 Services are independent to each other so if one service fails the other services won't be impacted. Since our GatewayAPI is independent so this can be deployed on multiple instances, so if it fails on one instance the service will still be available on other nodes. The project has a modular design  and therefore addition of a new service would not involve any architecture changes. For adding a new service you just need to add the appropriate REST API to the controller and make the corresponding UI changes.</br><br>
