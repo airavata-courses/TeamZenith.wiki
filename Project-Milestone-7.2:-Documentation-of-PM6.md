@@ -6,6 +6,7 @@ The monolithic application was divided into two parts:
 <br>We designed it this way so that all the main services(GatewayAPI) can be accessed by any client irrespective of the UI.
 <br />
 <br />
+
 ### Architecture:
 
 <br />
