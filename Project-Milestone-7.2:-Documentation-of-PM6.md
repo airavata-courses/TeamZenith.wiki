@@ -9,7 +9,7 @@ The monolithic application was divided into two parts:
 
 ### Architecture:
 
-https://github.com/airavata-courses/TeamZenith/blob/master/download.png
+![](https://github.com/airavata-courses/TeamZenith/blob/master/download.png)
 <br />
 <br />
 A separate VM is being used for running our database using AWS RDS so that impact to database will not have any impact on Gateway service API’s.</br><br>
