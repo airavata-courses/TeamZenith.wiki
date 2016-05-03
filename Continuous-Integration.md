@@ -12,6 +12,10 @@ Initially we successfully integrated Github directly with AWS code deploy using 
 We enabled webhook(Travis) in Github for doing build and generating a war file. We added a travis.yml file to our Milestone-4 code. This .yml file contains the script that travis will use to generate the .war file and zips it which is then pushed to AWS Code deploy and s3-bucket(repository→airavata-courses/TeamZenith). We also added a appspec.yml which contains the information regarding installation of application on ec2 server.
 Our current deployment process is :	Github → Travis → S3 → AWS Code Deploy
 Team’s discussions:-
-https://github.com/airavata-courses/TeamZenith/issues/49
-https://github.com/airavata-courses/TeamZenith/issues/42
-https://github.com/airavata-courses/TeamZenith/issues/43
+<br>
+https://github.com/airavata-courses/TeamZenith/issues/49 </br>
+<br>
+https://github.com/airavata-courses/TeamZenith/issues/42 </br>
+<br>
+https://github.com/airavata-courses/TeamZenith/issues/43 </br>
+
